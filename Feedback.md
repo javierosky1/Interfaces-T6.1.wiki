@@ -26,7 +26,9 @@ El README.md está muy completo y contiene toda la información sobre que hace l
 Los modelos y el viewmodel tienen una breve descripción de su función y sus métodos están bien explicados.
 
 ### Tooltips y Snackbars
-Al momento de escribir esto la app carece de Tooltips y Snackbars que se podrían implementar para confirmar la creación del pedido. El uso de Tooltips no es estrictamente necesario ya que todos los botones tienen un texto que describe su acción.
+La app tiene Tooltips en los botones de la pantalla de creación del pedido. Estos Tooltips no son necesarios ponerlos aquí ya que el botón ya cuenta con un texto descriptivo. En esta aplicación no sería estrictamente necesario poner Tooltips, pero si se ponen debería complementar la información que ya ofrece el propio botón sobre su acción.
+
+La app contiene los Snackbars necesarios como, por ejemplo, para confirmar la creación de un pedido.
 
 ### Manual de usuario
 El manual de usuario explica todas las acciones que se pueden llevar a cabo en la aplicación de manera clara y las Preguntas Frecuentes responden a preguntas importantes
